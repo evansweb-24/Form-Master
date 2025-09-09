@@ -1,0 +1,85 @@
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: hsl(198, 37%, 73%); 
+    margin: 0; 
+    padding: 20px; 
+} 
+ 
+.container { 
+    max-width: 3000px; 
+    margin: auto; 
+    background: rgb(255, 255, 255); 
+    padding: 20px; 
+    border-radius: 5px; 
+    box-shadow: 0 15px 10px rgba(0, 0, 0, 0.1); 
+} 
+ 
+h2 { 
+    text-align: center; 
+} 
+ 
+label { 
+    display: block; 
+    margin: 10px 0 5px; 
+} 
+ 
+input { 
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+} 
+
+select {
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+ 
+button { 
+    width: 100%; 
+    padding: 10px; 
+    background-color: rgb(94, 138, 219); 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+} 
+select option {
+    width: 100%; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+}
+
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  td, th {
+    border: 1px solid #dddddd;
+    background-color: #cdcdcd;
+    text-align: left;
+    padding: 8px;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #dddddd;
+  }
+  .low-stock {
+    background-color: red; /* Warna merah untuk stok di bawah 5 */
+    color: rgb(255, 255, 255); /* Warna teks putih untuk kontras */
+  }
+  
+  .high-stock {
+    background-color: green; /* Warna hijau untuk stok 5 atau lebih */
+    color: white; /* Warna teks putih untuk kontras */
+  }
+  

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+        <section class="container">
+            <form action="" id="formdata">
+
+                <header>FROM input Master dan stock data barang</header>
+
+                   <!--stock barang-->
+                <label for="kodeProduk">Kode Produk</label>
+                <input type="text" readonly name="Kode Produk" id="KodeProduk" value="MD-01">
+                <!--End kode name-->
+
+                <label for="namaProduk">Nama Produk</label>
+                <input type="text" name="Nama Produk" id="Namaproduk" placeholder="Nama produk" required/>
+
+                <label for="hargaProduk">Harga Produk</label>
+                <input type="text" name="Harga" id="Produk" placeholder="5000" required/>
+
+                <label for="Satuan">Satuan</label>
+                <select name="Satuan" id="Satuan">
+                    <option value="Gelas">gelas</option>
+                    <option value="Plastic">plastic</option>
+                    <option value="Botol">Botol</option>
+                </select>
+
+                <label for="Kategori">Kategori</label>
+                <select name="Kategori" id="Kategori">
+                    <option value="Minuma dingin">Minuman dingin</option>
+                    <option value="Snack">Snack</option>
+                    <option value="Buah">Buah</option>
+                    <option value="Makanan">Makanan</option>
+                </select>
+
+                <label for="URL Gambar">URL Gambar</label>
+                <input type="url" name="URL Gambar" id="URLGambar" placeholder="Masukan link gambar">
+
+                <label for="Stock barang">Stock barang</label>
+                <input type="number" name="Stock barang" id="Stockbarang" placeholder="100">
+                
+                <button type="button" onclick="saveForm()">simpan</button>
+                
+
+
+                <table id="productTable" border="1">
+                    <thead>
+                      <tr>
+                        <th>No</th>
+                        <th>Kode Produk</th>
+                        <th>Nama Produk</th>
+                        <th>Produk</th>
+                        <th>Satuan</th>
+                        <th>Kategori</th>
+                        <th>Stok Barang</th>
+                        <th>Gambar</th>
+                        <th>Aksi</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <!-- Konten tabel akan diisi secara dinamis -->
+                    </tbody>
+                  </table>
+                  
+                </section>
+            </form>
+
+        <script src="javascript.js"></script>
+</body>
+</html>
